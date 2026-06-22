@@ -1,5 +1,32 @@
 {
   "expo": {
+    "name": "MedLink",
+    "slug": "medlink",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo-app-medlink2.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/logo-app-medlink2.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.madufmarquess.medlink",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo-app-medlink2.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/logo-app-medlink2.png"
+    },
     "extra": {
       "eas": {
         "projectId": "a14e31a3-beba-454c-bd35-0e72ea2c1fd3"
